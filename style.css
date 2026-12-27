@@ -10,7 +10,6 @@ h2{margin:40px 0 16px;border-bottom:1px solid var(--line);padding-bottom:8px}
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:16px}
 .card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px;display:flex;flex-direction:column}
 .card h3{margin:0 0 6px}.card p{margin:0 0 14px;color:var(--mute);flex:1}
-.agent{border-top:3px solid var(--green)}
 .links{display:flex;gap:14px;align-items:center}
 .btn{background:var(--green);color:#fff;padding:6px 14px;border-radius:6px;display:inline-block}
 .btn:hover{text-decoration:none;filter:brightness(1.1)}
